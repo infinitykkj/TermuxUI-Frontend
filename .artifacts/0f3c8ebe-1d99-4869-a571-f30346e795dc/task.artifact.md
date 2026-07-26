@@ -1,10 +1,6 @@
-- `[x]` Update `app/src/main/res/xml/normal_ui_commands.xml` with `app_name` and `ui_title`
-- `[x]` Update `app/build.gradle` to parse XML and set app name/title
-- `[x]` Update `termux-shared/build.gradle` to generate `BuildConfig` with app name
-- `[x]` Update `app/src/main/res/values/strings.xml` to remove hardcoded names
-- `[x]` Update `app/src/main/res/layout/activity_termux.xml` to add ID to title TextView
-- `[x]` Update `app/src/main/java/com/termux/app/TermuxActivity.java` to load title from XML
-- `[x]` Update `termux-shared/src/main/java/com/termux/shared/termux/TermuxConstants.java` to use generated app name
-- `[x]` Fix storage permission redundant popup
-- `[x]` Replace `README.md` with custom fork documentation
-- `[x]` Verify build and implementation
+- `[x]` Fix `app/build.gradle` structure
+    - `[x]` Move dependencies outside `android` block
+    - `[x]` Consolidate all dependencies
+    - `[x]` Verify `compileSdk` resolution
+- `[x]` Fix syntax error in `normal_ui_commands.xml` (missing closing quote)
+- `[x]` Verify build

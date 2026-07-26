@@ -1,25 +1,18 @@
-# Implementation Plan - New README for Termux Fork
+# Implementation Plan - Fix Gradle Configuration Error
 
-The goal is to replace the generic Termux `README.md` with a custom one that highlights this fork's purpose as a "template/frontend for Termux-based apps".
+The user is encountering a `compileSdk` missing error after a project clean. This is likely due to structural issues in `app/build.gradle` or issues resolving the property from `gradle.properties`.
 
 ## Proposed Changes
 
-### Documentation
+### Build System
 
-#### [MODIFY] [README.md](file:///C:/xampp/htdocs/auth/termux-app/README.md)
-- Replace content with new documentation.
-- **Introduction**: Explain that this fork is a tool to create custom Android apps powered by Termux.
-- **Customization Guide**:
-    - **App Name & Title**: Document the new `app_name` and `ui_title` attributes in `normal_ui_commands.xml`.
-    - **Icon**: Explain how to replace `app/ic_launcher_source.png`.
-    - **Commands**: Document the `normal_ui_commands.xml` structure.
-- **XML Reference**:
-    - Detailed explanation of placeholders: `type=text`, `type=get_file_path`, `type=get_dir_path`.
-    - Examples of command definitions.
-- **Build Instructions**: Simple steps to build the APK.
+#### [MODIFY] [app/build.gradle](file:///C:/xampp/htdocs/auth/termux-app/app/build.gradle)
+- Move the `dependencies` block from inside the `android` block to the top level (outside `android`).
+- Simplify `compileSdk` and other property lookups to ensure they are correctly evaluated by the Android Gradle Plugin.
+- Consolidate all dependencies into a single top-level block.
 
 ## Verification Plan
 
-### Manual Verification
-- Read the new `README.md` to ensure all instructions are clear and accurate.
-- Verify that the paths mentioned for the icon and XML are correct.
+### Automated Tests
+- Run `./gradlew :app:assembleDebug` to verify the configuration and build success.
+- Run `./gradlew clean` to ensure the issue doesn't reappear after a clean.
