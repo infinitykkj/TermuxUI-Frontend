@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<commands
+    app_name="Termux Frontend Sample"
+    ui_title="Termux Frontend">
+    <command
+        label="Update Packages"
+        command="apt update &amp;&amp; apt upgrade -y" />
+
+    <command
+        label="Install packages"
+        command="apt install [hint=Package name:type=text] -y" />
+
+    <command
+        label="View file"
+        command="cat [hint=File path:type=get_file_path]" />
+
+    <command
+        label="Show Storage"
+        command="ls -la ~/storage" />
+
+    <command
+        label="Go Home"
+        command="cd ~" />
+
+    <command
+        label="Show Path (pwd)"
+        command="pwd" />
+
+    <command
+        label="Show User (whoami)"
+        command="whoami" />
+
+    <command
+        label="Custom Command"
+        command="[hint=Enter command:type=text]" />
+</commands>

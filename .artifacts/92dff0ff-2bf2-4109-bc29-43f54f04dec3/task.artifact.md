@@ -1,0 +1,18 @@
+- [x] Update root `build.gradle` with AGP `9.4.0-alpha06`
+- [x] Update `app/build.gradle`
+    - [x] Update DSL: `compileSdk`, `minSdk`, `targetSdk`, `packaging`
+    - [x] Update Java compatibility to `JavaVersion.VERSION_17`
+    - [x] Update `coreLibraryDesugaring` to `2.1.4`
+    - [x] Refactor `applicationVariants` and `outputFileName` logic
+- [x] Update `terminal-emulator/build.gradle`
+    - [x] Update DSL
+    - [x] Update Java compatibility to `JavaVersion.VERSION_17`
+- [x] Update `terminal-view/build.gradle`
+    - [x] Update DSL
+    - [x] Update Java compatibility to `JavaVersion.VERSION_17`
+- [x] Update `termux-shared/build.gradle`
+    - [x] Update DSL
+    - [x] Update Java compatibility to `JavaVersion.VERSION_17`
+    - [x] Update `coreLibraryDesugaring` to `2.1.4`
+- [x] Run `gradlew help` to verify configuration
+- [x] Run `gradlew :app:assembleDebug` to verify build

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="normal_ui_background">#FF1E1E1E</color>
+    <color name="normal_ui_button_stroke">#FFBBBBBB</color>
+    <color name="normal_ui_button_text">#FFFFFFFF</color>
+    <color name="normal_ui_title_text">#FFFFFFFF</color>
+</resources>
